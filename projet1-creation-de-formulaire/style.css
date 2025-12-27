@@ -1,0 +1,363 @@
+body{
+    padding: 0%;
+    margin: 0%;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    background-color: #14D1EB;
+}
+header{
+    position: relative;
+    height: 12vh;
+    width: 100%;
+    top: 0;
+    position: sticky;
+    inset: 0;
+    z-index: 100;
+    backdrop-filter: blur(10px);
+    isolation: isolate;
+    background: rgba(255, 236, 236, 0.383);
+}
+main{
+    padding: 0;
+    margin: 0;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+
+/* classe pour les boutons */
+.button{
+    padding: var(0.5rem, 0.9rem, 11.2rem);  
+    font-size: var(12px, 14px, 18px); 
+    text-align: center;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    border-radius: 1.3rem;
+    width: max-content;
+    background-color: #14D1EB;
+    text-decoration: none;
+    font-style: italic;
+    color: white;
+}
+.button:hover{
+    background-color: hsl(187, 100%, 89%);
+    color: black;
+}
+
+.accueil-btn{
+    height: 30px;
+    width: max-content;
+    display: block;
+    border-radius: .6rem;
+    padding: .6rem .9rem .3rem .9rem;
+    background-color: #14D1EB;
+}
+.accueil-btn:hover{
+    background-color: whitesmoke;
+    color: black;
+}
+
+.button-container{
+    display: flex;
+    gap: 15px;
+    font-size: 22px;
+}
+.accueil{
+    background-color: white;
+    height:var(100%, 64vh,  85vh) ;
+    width: 100%;
+    border: 3px solid #14D1EB;
+    position: relative;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+
+}
+.accueil a{
+    text-decoration: none;
+}
+.accueil h2{
+    font-size: var(17px,22px, 28px);
+}
+.accueil p{
+    text-align: justify;
+    font-size: larger;
+}
+
+.souvenir-container{
+    position: relative;
+    display: flex;
+    width: 100%;
+    justify-items: flex-start;
+}
+/* formulaires */
+form{
+    background-color: white;
+    padding: 20px;
+    height:var(100%, 64vh,  85vh) ;
+    width: var(60%,68%,60vw);
+    margin: 2rem;
+    position: relative;
+    border-radius: 2rem;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: start;
+    transition: 0.5s;
+
+}
+form h1{
+    font-size: var(14px , 3vw, 1.2rem);
+    transition: 0.5s;
+}
+/* tailles  couleurs et animation des cases de remplissage */
+input{
+    height: 40px;
+    border: none;
+    border-radius: 1.2rem;
+    width: 100%;
+    background-color:hsl(187, 100%, 89%);
+    position: relative;
+    overflow: hidden;
+}
+
+
+
+.input{
+    width: 100%; 
+    transition: 0.5s;  
+}
+.double-box-container{
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 20px;
+     transition: 0.5s;  
+}
+.inner-box{
+    gap: 10px;
+    display: grid;
+     transition: 0.3s; 
+}
+label{
+    letter-spacing: 0.5px;
+}
+
+.main-container{
+    width: 100%;
+    gap: 10px;
+    display: grid;
+    transition: 0.5s; 
+}
+/* partie de slection des genres */
+fieldset{
+    display: flex;
+    position: relative;
+    justify-content: flex-start;
+    align-items: flex-start;
+    align-content: flex-start;
+    align-self: flex-start;
+}
+fieldset input{
+    height: 20px;
+}
+.container-genre{
+    display: flex;
+   
+}
+.conditon-utilisation{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    position: relative;  
+     transition: 0.5s; 
+   
+}
+.condition-container{
+
+width: 300px;
+position: relative;
+ transition: 0.5s; 
+
+
+
+}
+
+.condition-container input{
+ height: 20px;
+ width: 10%;
+  transition: 0.5s; 
+
+}
+.compte{
+  transition: 0.5s;
+}
+
+.image{
+    width: max-content;
+    justify-content: center;
+    display: flex;
+}
+form img{
+   margin-top: 5px;
+    height: 10vh;
+    width: 80px;
+    top: 0;
+    display: none;
+    
+}
+form img{
+    transition: 0.5s;
+    height: var(40px, 43px, 45px);
+    width: var(40px, 43px, 45px) ;
+
+}
+h2{
+    font-size: var(1px, 1px, 1px);
+}
+.connexion{
+    height:var(100%, 64vh,  85vh) ;
+    width: var(60%,68%,60vw);
+    position: relative;
+}
+footer{
+    position: relative;
+    justify-content: center;
+    display: flex;
+    height: 18vh;
+    width: 100%;
+    inset: 0;
+    z-index: 0;
+    backdrop-filter: blur(3px);
+    isolation: isolate;
+    background: rgba(255, 236, 236, 0.383);
+}
+.souvenir{
+    display: flex;
+    justify-content: flex-start;
+    align-content: flex-start;
+    align-items: flex-start;
+  position: relative;
+}
+@media (min-width:800px) {
+.button{
+    padding: .4rem 0.6rem 0.5rem 0.4rem;  
+    font-size: 12px; 
+}
+.main-container{
+    width: 100%;
+    gap: 0px;
+    display: grid;
+}
+.inner-box{
+    gap: 0;
+}
+    form{
+        gap: 5px;
+         width: var(60%,68%,60vw)
+    }
+   main{
+    background-color: aqua;
+   }
+   .input{
+    position: relative;
+    height: 30px;
+   }
+   .double-box-container{
+    display: flex;
+    flex-direction: column;
+   }
+   .souvenir{
+    margin-top: 20px;
+   }
+   .compte{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+   }
+
+    
+}
+@media (min-width:600px) {
+       form img{
+        height: 40px;
+        width: 40px;
+        display: flex;
+    }
+
+    .input{
+        border: none;
+
+    }
+    form h1{
+        font-size: 19px;
+       top: 20px;
+       position: relative;
+    }
+    .conditon-utilisation{
+        display: grid;
+        gap: 15px;
+        
+    }
+    .compte{
+        position: relative;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        justify-items: center;
+    }
+    .compte input{
+       
+         }
+         
+    
+}
+@media (max-width:700px){
+    .main-container{
+        display: flex;
+        flex-direction: column;
+    }
+    .double-box-container{
+         display: flex;
+        flex-direction: column;
+    }
+}
+@media (min-width:450px) ,(max-width:450px) {
+    form{
+        height:var(60vh, 64vh, 60%) ;
+         width:60vw
+    }
+    form img{
+        height: 40px;
+        width: 40px;
+        display: flex;
+    }
+    .condition-container input{
+    height: 12px;
+    width: 10%;
+    margin-left: auto;
+   }
+   .condition-container {
+   font-size: 13px;
+
+}
+.souvenir {
+  position: relative;
+  padding-right:15rem ;
+  padding-left: var(0, 5rem, 10rem);
+}
+}
+
+@media (max-width:320px) {
+    
+}
+

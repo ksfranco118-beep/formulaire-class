@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header>
+        <!-- container pour le logo de la page d'inscription -->
+         <div class="logo">
+            <img src="" alt="">
+         </div>
+    </header>
+    <main>
+            
+            <!-- contenu du formulaire -->
+            <form action="">
+               <div class="image">
+                
+                    <img src="admin-image.jpg" alt="">
+               </div>
+                    <h1>Nouveau compte</h1>
+                
+                <!-- container des deux premiers  -->
+                <div class="double-box-container">
+                    <div class="main-container">
+                        <div class="inner-box">
+                           <label for="name" class="label">Nom</label>
+                           <input type="text" id="name" class="input" required placeholder="ex: OUEDRAOGO">
+                        </div>
+                    </div>  
+
+                      <div class="main-container">
+                        <div class="inner-box">
+                           <label for="first-name" class="label">Prenom</label>
+                           <input type="text" id="first-name" class="input" required placeholder="ex: jean">
+                        </div>
+                    </div>
+                </div> 
+                    <!-- container du milieu pour l'email -->
+                <div class="main-container">
+                    <div class="label">
+                     <label for="email" >Adresse email</label></div>
+                     <input type="email" id="email"  class="input" placeholder="ex: username@gmail.com">
+                </div>
+                     <!-- les deux containers des mots de passe -->
+                <div class="double-box-container">
+                    <div class="main-container">
+                        <div class="inner-box">
+                           <label for="password" class="label">Mot de passe</label>
+                           <input type="password" id="password" class="input" required placeholder="ex: AAaa!!12443rty*">
+                        </div>
+                    </div>
+                    <div class="main-container">
+                        <div class="inner-box">
+                           <label for="confirmation" class="label">Confirmation du mot de passe</label>
+                           <input type="text" id="confirmation" class="input" required placeholder="">
+                        </div>
+                    </div>
+                </div>
+                <!-- pour la date de naissance -->
+                <div class="main-container date-de-naissance">
+                    <label for="birth-date" class="label">Date de naissance</label>
+                    <input type="date"  id="birth-date" class="input" required>
+                 </div>
+                 <!-- option de precision de sexe -->
+                <fieldset>
+                    <legend>genre</legend>
+                    <div class="container-genre"> 
+                        <input type="radio" id="homme" required>
+                        <label for="homme">Homme</label>
+    
+                        <input type="radio" id="femme" required>
+                        <label for="femme">Femme</label>
+    
+                        <input type="radio" id="autre" required>
+                        <label for="autre">Autre</label>
+                    </div>  
+                </fieldset>
+                <div class="conditon-utilisation">
+                    <div class="condition-container">
+                        <input type="checkbox" id="condition">
+                         <label for="condition">j'accepte les conditions d'utilisation</label>
+
+                    </div>
+                    <div class="compte">
+                        <input type="submit" class="button " value="creer mon compte"> 
+                    </div>
+                </div>
+            </form>
+
+    </main>
+   <footer>
+        <p>Deja un compte ?<a href="connexion.html">Se connecter</a></p>
+    </footer>
+
+    
+</body>
+</html>
